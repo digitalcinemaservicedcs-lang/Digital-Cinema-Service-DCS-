@@ -1,0 +1,128 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Cinema Service (DCS)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: url('pattern.png'); /* Background pattern */
+      background-size: cover;
+      background-repeat: repeat;
+      color: #222;
+    }
+    header {
+      background: rgba(0,0,0,0.85);
+      color: #fff;
+      text-align: center;
+      padding: 20px 10px;
+    }
+    header img {
+      height: 60px;
+      margin-right: 10px;
+      vertical-align: middle;
+    }
+    h1 { display: inline-block; margin: 0; }
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+      background: rgba(255,255,255,0.92);
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .product {
+      display: inline-block;
+      width: 45%;
+      margin: 2%;
+      background: #fafafa;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 10px;
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .product button {
+      background: #28a745;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      margin-top: 5px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    form {
+      margin-top: 30px;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    form button {
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    footer {
+      background: rgba(0,0,0,0.85);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="DCS Logo">
+    <h1>Digital Cinema Service (DCS)</h1>
+  </header>  <div class="container">
+    <h2>Our Products</h2>
+    <div class="product">
+      <img src="3732T.jpg" alt="3732T Speaker">
+      <h3>3732T Speaker</h3>
+      <p>Price: ₹1,30,000</p>
+      <button onclick="buyNow('3732T Speaker','130000')">Buy Now</button>
+    </div><div class="product">
+  <img src="DSI2000.jpg" alt="DSI2000">
+  <h3>DSI 2000</h3>
+  <p>Price: ₹56,000</p>
+  <button onclick="buyNow('DSI 2000','56000')">Buy Now</button>
+</div>
+
+<h2>Submit Your Problem</h2>
+<form action="mailto:rajeshdcs@example.com" method="post" enctype="text/plain">
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="name" required>
+
+  <label for="number">Phone Number:</label>
+  <input type="tel" id="number" name="number" required>
+
+  <label for="problem">Your Problem:</label>
+  <textarea id="problem" name="problem" rows="4" required></textarea>
+
+  <button type="submit">Submit</button>
+</form>
+
+  </div>  <footer>
+    <p>Owner: Rajesh | Phone: 9335467011</p>
+    <p>© 2025 Digital Cinema Service (DCS). All rights reserved.</p>
+  </footer>  <script>
+    function buyNow(product, price){
+      const msg = `Hello, I want to buy ${product} (₹${price}).`;
+      window.open(`https://wa.me/919335467011?text=${encodeURIComponent(msg)}`);
+    }
+  </script></body>
+</html>
